@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b9a6eb259be7b04f928821b27c84038, type: 3}
+  m_Name: Storage Room Tablet Message
+  m_EditorClassIdentifier: Assembly-CSharp::TabletMessage
+  messageTitle: You're Invited!
+  senderName: AdIngram@GrayMatter.Engineering
+  messageBody: "We here at Gray Matter Engineering believe that it is important that
+    you feel like you are a part of a family! Because of that we are requiring every
+    employee to come to a Christmas potluck on Saturday, December 23rd. If you do
+    not celebrate Christmas, please pretend that it is a nonspecific winter celebration
+    featuring a man named \u2018Santa\u2019. We can\u2019t wait to see you there!"
